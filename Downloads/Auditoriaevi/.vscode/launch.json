@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-AuditoriaeviApplication<Auditoriaevi>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.auditoria.Auditoriaevi.AuditoriaeviApplication",
+            "projectName": "Auditoriaevi",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
